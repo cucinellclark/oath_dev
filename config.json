@@ -1,0 +1,4 @@
+{
+    "authentication_url": "https://user.patricbrc.org/authenticate",
+    "rast_auth_url": "http://rast.nmpdr.org/goauth/token?grant_type=client_credentials"
+}
